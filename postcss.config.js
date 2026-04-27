@@ -7,5 +7,5 @@ module.exports = {
     'postcss-preset-env': {
       features: { 'nesting-rules': true },
     },
-  }
-}
+  },
+};

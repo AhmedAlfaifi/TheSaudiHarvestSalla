@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Saudi Harvest | Local Theme Preview</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/app.css" />
+  </head>
+  <body class="theme-raed saudi-harvest-dev-page">
+    <main class="saudi-harvest-dev-shell">
+      <section class="saudi-harvest-dev-hero">
+        <div>
+          <div class="saudi-harvest-dev-eyebrow">Localhost:3000 Preview</div>
+          <h1>المحصول السعودي<br />The Saudi Harvest</h1>
+          <p>
+            هذه الصفحة هي وضع التطوير المحلي السريع للثيم نفسه على
+            <strong>localhost:3000</strong>. هي مناسبة لتطوير الهوية البصرية ومراجعة الـ CSS
+            والأصول، بينما يبقى <strong>salla theme preview</strong> هو وضع المعاينة الرسمي المتصل
+            بمتجر سلة وبياناته الحقيقية.
+          </p>
+          <div class="saudi-harvest-dev-actions">
+            <a class="saudi-harvest-dev-action is-primary" href="https://docs.salla.dev/422776m0"
+              >وثائق Salla Preview</a
+            >
+            <a
+              class="saudi-harvest-dev-action is-secondary"
+              href="https://github.com/SallaApp/theme-raed"
+              >قالب Theme Raed الرسمي</a
+            >
+          </div>
+        </div>
+        <div class="saudi-harvest-dev-hero-visual">
+          <img src="/images/brand/fayfa-front.png" alt="عبوة فيفاء" />
+          <img src="/images/brand/banimalik-front.png" alt="عبوة بني مالك" />
+        </div>
+      </section>
+
+      <section class="saudi-harvest-dev-note">
+        <strong>مهم:</strong>
+        <span>
+          الثيم الحقيقي يبقى Twilight-compatible بالكامل لأن `twilight.json` و`src/views`
+          و`webpack.config.js` محفوظة في الجذر. هذه الصفحة مجرد dev harness مدمج داخل نفس المشروع
+          وليست بديلًا عن `salla theme preview`.
+        </span>
+      </section>
+
+      <section class="saudi-harvest-dev-grid">
+        <article class="saudi-harvest-dev-card">
+          <h2>ما الذي تم تجهيزه؟</h2>
+          <ul>
+            <li>مجلد Twilight حقيقي مبني على `SallaApp/theme-raed`.</li>
+            <li>`npm run dev` لتطوير محلي سريع على `http://localhost:3000`.</li>
+            <li>`npm run build` لإخراج أصول الثيم إلى `public/`.</li>
+            <li>`npm run preview:salla` لمسار المعاينة الرسمي من سلة.</li>
+          </ul>
+        </article>
+
+        <article class="saudi-harvest-dev-card">
+          <h2>قبل المعاينة الرسمية</h2>
+          <ul>
+            <li>سجّل الدخول في Salla CLI عبر `salla login`.</li>
+            <li>اربط GitHub عبر PAT بصلاحية `repo` في Partners/CLI.</li>
+            <li>اختر demo store عند تشغيل `salla theme preview`.</li>
+            <li>تأكد أن `twilight.json` ما زال في الجذر قبل أي import.</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="saudi-harvest-dev-gallery">
+        <img src="/images/brand/store-scene-1.png" alt="مشهد من هوية المتجر 1" />
+        <img src="/images/brand/store-scene-2.png" alt="مشهد من هوية المتجر 2" />
+      </section>
+    </main>
+  </body>
+</html>
