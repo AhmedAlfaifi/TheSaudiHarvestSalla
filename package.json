@@ -1,21 +1,30 @@
 {
-  "name": "theme-raed",
-  "version": "1.0.3",
-  "description": "Salla Theme",
+  "name": "saudi-harvest-twilight-theme",
+  "version": "0.1.0",
+  "description": "Twilight-compatible Salla theme for The Saudi Harvest",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/SallaApp/theme-raed.git"
+    "url": "git+https://github.com/your-github-username/saudi-harvest-twilight-theme.git"
+  },
+  "engines": {
+    "node": ">=20"
   },
   "scripts": {
-    "preinstall": "npx only-allow pnpm",
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "production": "webpack --mode production",
-    "prod": "webpack --mode production",
-    "development": "webpack --mode development",
-    "watch": "webpack --mode development --watch"
+    "build": "webpack --mode production",
+    "prod": "npm run build",
+    "production": "npm run build",
+    "dev": "node scripts/dev-runner.js",
+    "dev:assets": "webpack --mode development --watch",
+    "development": "npm run dev:assets",
+    "watch": "npm run dev:assets",
+    "serve:local": "live-server public --host=127.0.0.1 --port=3000 --entry-file=dev/index.html --no-browser --quiet",
+    "preview:salla": "salla theme preview",
+    "lint": "node scripts/validate-theme.js",
+    "format": "prettier --write --ignore-unknown \"README.md\" \"package.json\" \"twilight.json\" \".gitignore\" \".prettierrc.json\" \"webpack.config.js\" \"tailwind.config.js\" \"postcss.config.js\" \"scripts/**/*.js\" \"src/dev/**/*.html\" \"src/assets/styles/04-components/saudi-harvest-brand.scss\"",
+    "test": "npm run lint"
   },
-  "author": "Salla",
+  "author": "The Saudi Harvest",
   "dependencies": {
     "@babel/runtime": "^7.28.6",
     "animejs": "^3.2.1",
@@ -41,11 +50,13 @@
     "css-loader": "^6.5.0",
     "css-minimizer-webpack-plugin": "^7.0.2",
     "glob": "^11.0.3",
+    "live-server": "^1.2.2",
     "mini-css-extract-plugin": "^2.10.0",
     "postcss": "^8.5.6",
     "postcss-import": "^16.1.1",
     "postcss-loader": "^8.2.0",
     "postcss-preset-env": "^8.0.1",
+    "prettier": "^3.6.2",
     "sass": "^1.97.3",
     "sass-loader": "^16.0.6",
     "tailwindcss": "^3.4.19",
