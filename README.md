@@ -134,7 +134,7 @@ salla store list
   "build": "webpack --mode production",
   "preview:salla": "salla theme preview",
   "lint": "node scripts/validate-theme.js",
-  "format": "prettier --write \"README.md\" \"package.json\" \"twilight.json\" \".gitignore\" \"webpack.config.js\" \"tailwind.config.js\" \"postcss.config.js\" \"scripts/**/*.js\" \"src/dev/**/*.html\" \"src/assets/styles/04-components/saudi-harvest-brand.scss\""
+  "format": "prettier --write --ignore-unknown \"README.md\" \"package.json\" \"twilight.json\" \".gitignore\" \".prettierrc.json\" \"webpack.config.js\" \"tailwind.config.js\" \"postcss.config.js\" \"scripts/**/*.js\" \"src/dev/**/*.html\" \"src/assets/styles/04-components/saudi-harvest-brand.scss\""
 }
 ```
 
@@ -164,7 +164,7 @@ git commit -m "Prepare theme for GitHub import into Salla"
 Add your GitHub remote:
 
 ```bash
-git remote add origin https://github.com/<your-account>/saudi-harvest-twilight-theme.git
+git remote add origin https://github.com/AhmedAlfaifi/TheSaudiHarvestSalla.git
 ```
 
 Push:
@@ -183,7 +183,7 @@ git push -u origin main
 - `public/` contains the latest built assets
 - `npm run lint` passes
 - `README.md` still explains both preview modes clearly
-- `twilight.json` placeholder values such as repository URL and author email are updated to your real values before import/publish
+- `twilight.json` placeholder values such as author email are updated to your real values before import/publish
 
 ## Import into Salla Partners Portal
 
